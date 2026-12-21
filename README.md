@@ -601,4 +601,6 @@ Each game runs an FSM loop (`Game.Run`) driven by `TurnEvent` values sent over a
 
 ## License
 
-[Apache 2.0](LICENSE)
+The original source code of this project is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). This is a source-available license, not OSI-approved open source.
+
+Third-party dependencies, including the contents of `vendor/`, retain their respective licenses.

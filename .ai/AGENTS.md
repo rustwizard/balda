@@ -11,7 +11,7 @@
 
 - **Module path:** `github.com/rustwizard/balda`
 - **Go version:** 1.26
-- **License:** Apache 2.0
+- **License:** MIT + NO CLAUDE License (MITNC-1.0), source-available — see [LICENSE](../LICENSE).
 
 ---
 
