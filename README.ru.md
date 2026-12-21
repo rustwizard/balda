@@ -599,4 +599,6 @@ Swagger UI доступен по адресу `/balda/api/v1/docs` при зап
 
 ## Лицензия
 
-[Apache 2.0](LICENSE)
+Исходный код проекта распространяется под [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Это source-available лицензия, не одобренная OSI как open source.
+
+Сторонние зависимости, включая содержимое `vendor/`, сохраняют собственные лицензии.
